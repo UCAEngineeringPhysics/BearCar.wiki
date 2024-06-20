@@ -39,11 +39,11 @@ A trained autopilot model will be saved as `~/BearCart/data/<year-month-day-hour
 # Model Transfer (from host to RPi)
 __Log out from the host machine by pressing `Ctrl+d` in terminal.__
 ```bash
-rsync -rv <username>@<ip_address>:~BearCart/data/<year-month-day-hour-minute>/DonkeyNet-0.001lr-15epochs.pth ~/BearCart/models/ 
+rsync -rv <username>@<ip_address>:~BearCart/data/<year-month-day-hour-minute>/DonkeyNet-15epochs-0.001lr.pth ~/BearCart/models/ 
 ```
 Example:
 ```bash
-rsync -rv team-a@192.168.0.112:~BearCart/data/2022-02-22-22-22/DonkeyNet-0.001lr-15epochs.pth ~/BearCart/models/ 
+rsync -rv team-a@192.168.0.112:~/BearCart/data/2022-02-22-22-22/DonkeyNet-15epochs-0.001lr.pth ~/BearCart/models/ 
 ```
 
 # Run Autopilot (On Raspberry Pi)
