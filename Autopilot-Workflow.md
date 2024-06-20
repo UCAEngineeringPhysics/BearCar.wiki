@@ -9,11 +9,11 @@ Data will be saved to `~/BearCart/data/<year-month-day-hour-minute>/` directory 
 # Data Transfer (from RPi to host)
 __Power up the Raspberry Pi from the USB-C port.__
 ```bash
-rsync -rv ~/BearCart/data/<year-month-day-hour-minute> <username>@<ip_address>:~BearCart/data/
+rsync -rv ~/BearCart/data/<year-month-day-hour-minute> <username>@<ip_address>:~/BearCart/data/
 ```
 Example:
 ```bash
-rsync -rv ~/BearCart/data/2022-02-22-22-22 team-a@192.168.0.112:~BearCart/data/
+rsync -rv ~/BearCart/data/2022-02-22-22-22 team-a@192.168.0.112:~/BearCart/data/
 ```
 
 # Autopilot Model Training (On host machine)
@@ -23,7 +23,7 @@ ssh <username>@<ip_address>
 ```
 Example:
 ```bash
-team-a@192.168.0.112
+ssh team-a@192.168.0.112
 ```
 You'll be asked to confirm the remote access the first time to do so. You'll also need to input password for the account on that host machine. _You won't see your password in any format when you type it._
 2. Run model training script
